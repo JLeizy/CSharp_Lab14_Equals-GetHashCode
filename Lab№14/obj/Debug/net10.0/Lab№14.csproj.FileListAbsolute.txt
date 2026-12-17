@@ -1,0 +1,17 @@
+D:\Лабы КПиЯП\Lab№14\Lab№14\bin\Debug\net10.0\Lab№14.exe
+D:\Лабы КПиЯП\Lab№14\Lab№14\bin\Debug\net10.0\Lab№14.deps.json
+D:\Лабы КПиЯП\Lab№14\Lab№14\bin\Debug\net10.0\Lab№14.runtimeconfig.json
+D:\Лабы КПиЯП\Lab№14\Lab№14\bin\Debug\net10.0\Lab№14.runtimeconfig.dev.json
+D:\Лабы КПиЯП\Lab№14\Lab№14\bin\Debug\net10.0\Lab№14.dll
+D:\Лабы КПиЯП\Lab№14\Lab№14\bin\Debug\net10.0\Lab№14.pdb
+D:\Лабы КПиЯП\Lab№14\Lab№14\obj\Debug\net10.0\Lab№14.GeneratedMSBuildEditorConfig.editorconfig
+D:\Лабы КПиЯП\Lab№14\Lab№14\obj\Debug\net10.0\Lab№14.AssemblyInfoInputs.cache
+D:\Лабы КПиЯП\Lab№14\Lab№14\obj\Debug\net10.0\Lab№14.AssemblyInfo.cs
+D:\Лабы КПиЯП\Lab№14\Lab№14\obj\Debug\net10.0\Lab№14.csproj.CoreCompileInputs.cache
+D:\Лабы КПиЯП\Lab№14\Lab№14\obj\Debug\net10.0\Lab№14.sourcelink.json
+D:\Лабы КПиЯП\Lab№14\Lab№14\obj\Debug\net10.0\Lab№14.dll
+D:\Лабы КПиЯП\Lab№14\Lab№14\obj\Debug\net10.0\refint\Lab№14.dll
+D:\Лабы КПиЯП\Lab№14\Lab№14\obj\Debug\net10.0\Lab№14.pdb
+D:\Лабы КПиЯП\Lab№14\Lab№14\obj\Debug\net10.0\Lab№14.genruntimeconfig.cache
+D:\Лабы КПиЯП\Lab№14\Lab№14\obj\Debug\net10.0\ref\Lab№14.dll
+D:\Лабы КПиЯП\Lab№14\Lab№14\obj\Debug\net10.0\Lab№14.csproj.Up2Date
